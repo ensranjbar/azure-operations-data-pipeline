@@ -1,0 +1,8 @@
+PID: 11895 START: 1778445043131738112 :+++++++++++++++NEW COMMAND+++++++++++++++++++ starting new command: init [sid=repo-20260510T202955Z-P00002e77/repo-20260510T203043Z-P00002e77]
+
+PID: 11895 START: 1778445043198775040 :git command None ['git', 'config', '--get', 'trace2.eventtarget'] with debug: : git config --get trace2.eventtarget 1>| 2>|
+
+PID: 11895 END: 1778445043252662272 :git command None ['git', 'config', '--get', 'trace2.eventtarget'] with debug: : git config --get trace2.eventtarget 1>| 2>|
+
+PID: 11895 END: 1778445043256616704 :+++++++++++++++NEW COMMAND+++++++++++++++++++ starting new command: init [sid=repo-20260510T202955Z-P00002e77/repo-20260510T203043Z-P00002e77]
+
